@@ -207,15 +207,7 @@ Potential improvements for your IA:
 6. **Distance Visualization**: Visual depth map overlay
 7. **Calibration Wizard**: Guided calibration process
 
-## IA Documentation Suggestions
 
-For your Computer Science IA, consider documenting:
-1. **Problem Statement**: Why interactive walls are useful
-2. **Design**: System architecture and algorithm choices
-3. **Implementation**: Code structure and key functions
-4. **Testing**: Accuracy of distance estimation and gesture recognition
-5. **Evaluation**: Performance metrics (FPS, accuracy, range)
-6. **Limitations**: Current constraints and future work
 
 ## License
 
@@ -232,4 +224,5 @@ This project is created for educational purposes (Computer Science IA).
 If you encounter issues or have questions about the implementation, refer to:
 - MediaPipe documentation for hand tracking details
 - OpenCV tutorials for camera and image processing
+
 - Computer vision textbooks for distance estimation theory
